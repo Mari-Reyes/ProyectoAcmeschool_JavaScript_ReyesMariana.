@@ -28,12 +28,11 @@
       </span>
     </a>
 
-    <nav class="nav-links" aria-label="Navegación portal académico">
+        <nav class="nav-links" aria-label="Navegación portal académico">
       <a
         href="gestion-usuarios.html"
-        class="nav-item is-active"
+        class="nav-item"
         data-nav="users-management"
-        aria-current="page"
       >
         GESTIÓN DE USUARIOS
       </a>
@@ -51,6 +50,15 @@
       >
         USUARIO
       </a>
+
+      <a
+        href="gestion-estudiantes.html"
+        class="nav-item"
+        data-nav="estudents-management"
+      >
+        GESTIÓN ESTUDIANTES
+      </a>
+    
       <button
         type="button"
         class="nav-item nav-item--logout"
@@ -71,9 +79,9 @@
       </div>
 
       <div class="users-hero__box">
-        <h1 class="users-hero__title" id="users-hero-title">Gestión de usuarios.</h1>
+        <h1 class="users-hero__title" id="users-hero-title">Gestión de estudiantess.</h1>
         <p class="users-hero__subtitle">
-          Crea, consulta, actualiza o elimina los usuarios con acceso a los módulos privados de Acme School.
+          Crea, consulta, actualiza o elimina los estudiantes con acceso a los módulos privados de Acme School.
         </p>
       </div>
     </section>
@@ -83,10 +91,10 @@
       <div class="search-box">
         <input
           type="search"
-          id="input-search-user-name"
+          id="input-search-user-name-student"
           class="search-box__input"
-          placeholder="Buscar usuario..."
-          data-searching-placeholder="Buscando usuario..."
+          placeholder="Buscar estudiante..."
+          data-searching-placeholder="Buscando estudiante..."
           autocomplete="off"
         />
         <button

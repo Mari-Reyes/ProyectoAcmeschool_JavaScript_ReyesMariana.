@@ -22,7 +22,7 @@ button{cursor:pointer;border:0}
 .btn-edit-profile,.btn-save-profile,.btn-profile-back,.btn-portal-action,.btn-create-user,.btn-user-action,
 .btn-confirm-delete,.btn-save-yes,.btn-save-no,.btn-submit-create-user,.btn-create-exam,.btn-view-exam,
 .btn-edit-exam,.btn-delete-exam,.btn-save-exam-changes,.btn-save-new-exam,.btn-save-single-question,
-.btn-add-question,.btn-confirm-delete-exam,.btn-confirm-logout,.btn-auth-submit,.btn-mark-done,.nav-item, .btn-portal-action--estudents{
+.btn-add-question,.btn-confirm-delete-exam,.btn-confirm-logout,.btn-auth-submit,.btn-mark-done,.nav-item,.btn-portal-action--estudents,.estudents-management{
   transition:transform var(--ease),box-shadow var(--ease),background var(--ease),color var(--ease);
 }
 .btn-start-exam:hover,.btn-begin-exam:hover:not(:disabled),.btn-submit-data:hover,.btn-send-answers:hover,.btn-modal-light:hover,
@@ -30,7 +30,7 @@ button{cursor:pointer;border:0}
 .btn-create-user:hover,.btn-user-action:hover,.btn-confirm-delete:hover,.btn-save-yes:hover,.btn-save-no:hover,
 .btn-submit-create-user:hover,.btn-create-exam:hover,.btn-view-exam:hover,.btn-edit-exam:hover,.btn-delete-exam:hover,
 .btn-save-exam-changes:hover,.btn-save-new-exam:hover,.btn-save-single-question:hover,.btn-add-question:hover,
-.btn-confirm-delete-exam:hover,.btn-confirm-logout:hover,.btn-auth-submit:hover,.btn-mark-done:hover{
+.btn-confirm-delete-exam:hover,.btn-confirm-logout:hover,.btn-auth-submit:hover,.btn-mark-done:hover, .btn-portal-action--estudents,.estudents-management{
   transform:translateY(-3px) scale(1.05);box-shadow:var(--shadow-up);
 }
 .btn-start-exam:active,.btn-begin-exam:active,.btn-submit-data:active,.btn-send-answers:active,.btn-modal-light:active,
