@@ -4,7 +4,7 @@
  * Estudiantes, Exámenes, Preguntas, Opciones e Intentos de Acme School.
  */
 
-export const ALLOWED_ROLES = Object.freeze(['Docente', 'Administrador']);
+export const ALLOWED_ROLES = Object.freeze(['Docente', 'Administrador', 'Estudiante']);
 export const INSTITUTIONAL_DOMAIN = '@acmeschool.edu';
 
 /**
@@ -100,7 +100,7 @@ export function validateUserSchema(user = {}) {
     errors.phone = 'El teléfono debe tener exactamente 10 dígitos numéricos.';
   }
   if (!ALLOWED_ROLES.includes(String(user.role ?? '').trim())) {
-    errors.role = 'Selecciona un cargo válido (Docente o Administrador).';
+    errors.role = 'Selecciona un cargo válido (Docente, Administrador, Estudiante).';
   }
   if (!isValidPassword(user.password)) {
     errors.password =

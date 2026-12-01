@@ -29,7 +29,7 @@ export function createUserCardElement(user = {}, { onSelectUser = null } = {}) {
   card.className = 'user-card';
   card.tabIndex = 0;
   card.dataset.userId = String(user.id ?? '');
-  card.setAttribute('aria-label', `Gestionar usuario ${user.name ?? ''}`.trim());
+  card.setAttribute('aria-label', `Gestionar estudiante ${user.name ?? ''}`.trim());
 
   card.append(
     createFieldRow('Nombre de usuario:', user.name ?? '', 'name'),

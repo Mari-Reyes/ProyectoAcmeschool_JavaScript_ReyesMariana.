@@ -76,6 +76,26 @@ export const SEED_USERS = Object.freeze([
     role: 'Docente',
     password: 'DocenteVargas.6',
     isPrimaryAdmin: false
+  },
+  {
+    id: 'usr-std-008',
+    name: 'Marlon Alexander Nieto Suarez',
+    document: '1095476859',
+    email: 'marlon.suarez@acmeschool.edu',
+    phone: '3013455530',
+    role: 'Estudiante',
+    password: 'StudentAlex.5',
+    isPrimaryAdmin: false
+  },
+  {
+    id: 'usr-std-009',
+    name: 'Carolina Florez Pabón',
+    document: '1365798212',
+    email: 'carolina.pabon@acmeschool.edu',
+    phone: '3124365429',
+    role: 'Estudiante',
+    password: 'StudentCaro.6',
+    isPrimaryAdmin: false
   }
 ]);
 
