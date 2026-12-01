@@ -22,7 +22,7 @@ button{cursor:pointer;border:0}
 .btn-edit-profile,.btn-save-profile,.btn-profile-back,.btn-portal-action,.btn-create-user,.btn-user-action,
 .btn-confirm-delete,.btn-save-yes,.btn-save-no,.btn-submit-create-user,.btn-create-exam,.btn-view-exam,
 .btn-edit-exam,.btn-delete-exam,.btn-save-exam-changes,.btn-save-new-exam,.btn-save-single-question,
-.btn-add-question,.btn-confirm-delete-exam,.btn-confirm-logout,.btn-auth-submit,.btn-mark-done,.nav-item{
+.btn-add-question,.btn-confirm-delete-exam,.btn-confirm-logout,.btn-auth-submit,.btn-mark-done,.nav-item, .btn-portal-action--estudents{
   transition:transform var(--ease),box-shadow var(--ease),background var(--ease),color var(--ease);
 }
 .btn-start-exam:hover,.btn-begin-exam:hover:not(:disabled),.btn-submit-data:hover,.btn-send-answers:hover,.btn-modal-light:hover,
